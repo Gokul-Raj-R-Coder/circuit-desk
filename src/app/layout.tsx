@@ -26,7 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <span style={{ fontSize: "20px", fontWeight: 700, color: "#60a5fa" }}>Circuit</span>
             <span style={{ fontSize: "20px", fontWeight: 700, color: "#e2e8f0" }}>Desk</span>
           </a>
-          <a href="https://github.com/YOUR_USERNAME/circuit-desk"
+          <a href="https://github.com/Gokul-Raj-R-Coder/circuit-desk"
             target="_blank"
             style={{
               color: "#94a3b8",
